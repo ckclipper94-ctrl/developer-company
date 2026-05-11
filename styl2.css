@@ -1,0 +1,224 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    position: fixed;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+.header h1{
+    color: blue;
+    padding-left: 15px;
+}
+
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right: 30px;
+    color: blue;
+}
+
+.list li a{
+    text-decoration: none;
+    color: blue;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+.list li a:hover{
+    background-color: red;
+}
+
+
+.pool h4{
+    padding-left: 30px;
+    padding-top: 20px;
+}
+
+.pool h1{
+    padding-left: 30px;
+    padding-top: 20px;
+}
+
+.pool p{
+    padding-left: 30px;
+    padding-top: 10px;
+}
+
+.pool{
+    padding-top: 30px;
+}
+
+.bush{
+    display: flex;
+}
+
+.ahmed{
+    display: flex;
+    gap: 5px;
+}
+
+.qa{
+    background-color: aliceblue;
+    width: 850px;
+    height: 200px;
+    padding-left: 30px;
+    margin-left: 30px;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.qa i{
+    color: blue;
+    padding-top: 20px;
+    padding-left: 10px;
+}
+
+.qa h2{
+    padding-top: 10px;
+}
+.qa p{
+    padding-top: 10px;
+}
+
+.map{
+    margin-left: 80px;
+    background-color:blue ;
+    height: 200px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+
+.map h2{
+    color: white;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+.map p{
+    color: white;
+    padding-left: 20px;
+    padding-top: 20px;
+    width: 400px;
+}
+
+.map i{
+    color: white;
+    padding-left: 10px;
+    padding-top: 10px;
+    
+}
+
+.ii{
+    height: 200px;
+    background-color:aliceblue ;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+.ii i{
+    color: blue;
+    padding-left: 10px;
+}
+
+.ii h2{
+     color:black;
+    padding-left: 20px;
+    padding-top: 20px
+}
+
+.ii p{
+    color:black;
+    padding-left: 20px;
+    padding-top: 20px;
+    width: 400px;
+}
+
+.ii i{
+    color: blue;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.ee{
+    display: flex;
+    gap: 100px;
+
+    margin-left: 300px;
+    margin-top: 50px;
+
+}
+
+.llow h1{
+    padding-left: 450px;
+    padding-top: 50px;
+
+}
+
+.llow p{
+    padding-left: 360px;
+    padding-top: 10px;
+}
+
+.beel p{
+    padding-top: 40px;
+    padding-left: 30px;
+}
+
+.beel h3{
+    padding-left: 30px;
+    padding-top: 20px;
+}
+
+.beel{
+    background-color:aliceblue;
+     width: 300px;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.lay{
+    padding-left: 500px;
+    padding-top: 50px;
+    
+}
+
+.lay h1{
+    padding-left: 60px;
+}
+
+.kee{
+    display: flex;
+    gap: 800px;
+    margin-top: 30px;
+    background-color:aliceblue;
+    
+}
+
+.kee h3{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.listi{
+    list-style: none;
+    padding-top: 10px;
+}
+
+.gon{
+    display: flex;
+    gap: 50px;
+}
+

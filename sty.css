@@ -1,0 +1,437 @@
+ *{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+        position: fixed;
+        position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+
+}
+.header h1{
+    color: blue;
+    padding-left: 15px;
+}
+
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right: 30px;
+    color: blue;
+}
+
+.list li a{
+    text-decoration: none;
+    color: blue;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+.list li a:hover{
+    background-color: red;
+}
+
+.all{
+    display: flex;
+    width: 90%;
+    margin: auto;
+    gap: 50px;
+    margin-top: 60px;
+    justify-content: space-around;
+}
+
+.xo{
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.button1 button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.button2 button{
+    background-color: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    padding: 10px 10px;
+    
+}
+
+.image img{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+    animation: image 3s;
+
+
+
+    
+    
+  
+}
+
+@keyframes image{
+    from{
+        transform: translate(400px);
+        to{
+            transform: translate(opx);
+        }
+    }
+}
+
+
+
+
+.title{
+    width: 400px;
+    padding-top: 30px;
+    padding-left: 20px;
+}
+
+.title span{
+    color: blue;
+}
+
+.title p{
+    color: black;
+    padding-top: 20px;
+}
+
+.title h1{
+  
+}
+
+
+
+.shape img {
+
+    width: 500px;
+    height: 400px;
+    margin-left: 60px;
+    border-radius: 20px;
+    
+    
+    
+}
+
+.sow{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px 0;
+    
+}
+
+.how{
+    display: flex;
+    gap: 100px;
+    
+}
+
+
+
+ 
+
+.qoral{
+    
+    padding-left: 400px;
+    padding-bottom: 100px;
+}
+
+.qoral h4{
+    color:#2563eb;
+    
+}
+.qoral h2{
+    padding-top: 5px;
+}
+
+.qoral p{
+    padding-top: 10px;
+}
+
+.box2{
+    padding-top: 20px;
+    color:#2563eb ;
+}
+
+.qaab{
+    width: 300px;
+    height: 180px;
+    background-color: aliceblue;
+    border-radius: 10px;
+
+}
+.qaab h3 {
+    padding-left: 50px;
+    padding-top: 10px;
+    
+}
+.qaab p {
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.qaab i{
+    padding-left: 25px;
+    color: blue;
+}
+.we{
+    display: flex;
+    justify-content: center;
+    gap: 110px;
+    margin-top: 50px;
+    padding-left: 10px;
+}
+
+.full{
+    padding-left: 500px;
+}
+
+.full p{
+    padding-top: 10px;
+}
+
+.full h1{
+    padding-left: 100px;
+}
+
+.dow{
+    display: flex;
+    gap: 50px;
+}
+
+.kull img{
+    width: 300px;
+    margin-top: 20px;
+    margin-left: 35px;
+    border-radius: 10px;
+}
+
+.kull h5{
+padding-left: 35px;
+}
+.kull p{
+    padding-left: 35px;
+}
+
+.qow{
+    padding-top: 35px;
+    padding-left: 10px;
+}
+
+.qow p{
+    padding-top: 10px;
+}
+
+.mask{
+    display: flex;
+    width: 200px;
+    height: 30px;
+    background-color:aliceblue ;
+    margin-top: 30px;
+}
+.tol{
+    display: flex;
+    gap:50px;
+}
+
+.break{
+    display: flex;
+    gap: 300px;
+    margin-left: 30px;
+}
+
+.yu{
+    padding-left: 500px;
+}
+
+.jil{
+    display: flex;
+    gap: 30px;
+}
+
+.yu h1{
+    padding-left: 75px;
+}
+.yu p{
+    padding-top: 5px;
+}
+
+.dash{
+    padding-left: 500px;
+    padding-top: 50px;
+    background-color: aliceblue;
+    margin-top: 40px;
+    height: 400px;
+    
+}
+
+.dash h1{
+
+    padding-left: 128px;
+}
+.dash p {
+    padding-top: 5px;
+}
+
+.biil input{
+    width: 200px;
+    height: 23px;
+}
+
+.farin input{
+    width: 440px;
+    height: 50px;
+    margin-top: 2px;
+   
+    
+    
+}
+
+.biil{
+    /* margin-top: 20px; */
+}
+
+.farin h5{
+    padding-top: 20px;
+}
+
+.box9{
+    width: 445px;
+    height: 20px;
+    background-color: blue;
+    border-radius: 2px;
+    margin-top: 20px;
+}
+.box9 h6{
+    color: white;
+    padding-left: 200px;
+    padding-top: 5px;
+}
+
+.dhamaad{
+    display: flex;
+    gap: 400px;
+}
+
+.dhamaad h6{
+    color: black;
+}
+
+.you{
+    display: flex;
+    gap: 30px;
+}
+
+.you i{
+    color: black;
+}
+
+.min{
+    display: flex;
+    gap: 20px;
+}
+
+.min h6{
+    color:black;
+}
+
+.daan{
+    padding-top: 50px;
+    padding-left: 50px;
+    background-color: aqua;
+}
+
+
+
+.hero{
+     display: flex;
+    width: 90%;
+    margin: auto;
+    gap: 50px;
+    margin-top: 60px;
+    justify-content: space-around;
+}
+  
+    
+
+
+.hero-text{
+  width:30;
+}
+
+.tag{
+  background:#dbeafe;
+  color:#2563eb;
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+color: blue;
+    padding-left: 15px;
+}
+
+.hero span{
+  color:#2563eb;
+}
+
+
+
+
+ 
+
+.hero-image img{
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+}
+   
+.told{
+    display: flex;
+    gap: 30px;
+}
+
+.kee{
+    display: flex;
+    gap: 800px;
+    margin-top: 30px;
+    background-color:aliceblue;
+    
+}
+
+.kee h3{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.listi{
+    list-style: none;
+    padding-top: 10px;
+}
+
+.gon{
+    display: flex;
+    gap: 50px;
+}
+
+
+
+

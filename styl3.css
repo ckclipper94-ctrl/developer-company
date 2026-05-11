@@ -1,0 +1,158 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+.header h1{
+    color: blue;
+    padding-left: 15px;
+}
+
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right: 30px;
+    color: blue;
+}
+
+.list li a{
+    text-decoration: none;
+    color: blue;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+.list li a:hover{
+    background-color: red;
+}
+
+.folo h1{
+    padding-left: 40px;
+    padding-top: 40px;
+}
+.folo p{
+padding-top: 10px;
+padding-left: 40px;
+}
+    
+.nan{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.bu button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.dow{
+    display: flex;
+    gap: 50px;
+}
+
+.kull img{
+    width: 300px;
+    margin-top: 20px;
+    margin-left: 35px;
+    border-radius: 10px;
+}
+
+.kull h5{
+padding-left: 35px;
+}
+.kull p{
+    padding-left: 35px;
+}
+
+.nune{
+    width: 600px;
+    height: 200px;
+    background-color: aliceblue;
+    margin-left: 400px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.bowe{
+    display: flex;
+    gap: 10px;
+    margin-left: 50px;
+    padding-top: 15px;
+}
+
+.ka button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.nuun h2{
+    padding-top: 50px;
+    padding-left: 100px;
+    
+}
+
+.nuun p{
+    padding-left: 50px;
+    padding-top: 10px;
+}
+
+.loyer{
+     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+
+}
+
+.emplo{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.kee{
+    display: flex;
+    gap: 800px;
+    margin-top: 30px;
+    background-color:aliceblue;
+    
+}
+
+.kee h3{
+    padding-left: 50px;
+    padding-top: 20px;
+}
+.listi{
+    list-style: none;
+    padding-top: 10px;
+}
+
+.gon{
+    display: flex;
+    gap: 50px;
+}
+
+    
+    

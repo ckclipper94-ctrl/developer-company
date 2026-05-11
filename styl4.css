@@ -1,0 +1,140 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial,;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aliceblue;
+    position: fixed;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+}
+.header h1{
+    color: blue;
+    padding-left: 15px;
+}
+
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding-right: 30px;
+    color: blue;
+}
+
+.list li a{
+    text-decoration: none;
+    color: blue;
+    padding: 5px;
+    border-radius: 2px;
+}
+
+.list li a:hover{
+    background-color: red;
+}
+
+.xo{
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.button1 button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.button2 button{
+    background-color: white;
+    color: #2563eb;
+    border: 1px solid #2563eb;
+    padding: 10px 10px;
+    
+}
+
+.ool{
+    padding-left: 500px;
+    padding-top: 200px;
+
+    width: 300px;
+    height: 500px;
+    background-color: aliceblue;
+}
+
+.name button{
+     color: #2563eb;
+    border: 1px solid #2563eb;
+    padding: 8px 80px;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-top: 5px;
+}
+
+.hilo button{
+      background-color:#2563eb;
+    color: white;
+    padding: 10px 80px;
+    border-radius: 5px;
+    border: 1px solid black;
+    
+}
+
+.hilo button{
+    margin-top: 10px;
+}
+
+.para p{
+    padding-top: 5px;
+}
+
+.dis{
+    display: flex;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.fiilo button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+
+
+.sing{
+    width: 500px;
+    height: 400px;
+    background-color: aliceblue;
+    margin-top: 200px;
+    margin-left: 400px;
+    border-radius: 10px;
+    padding-left: 200px;
+}
+.name h4{
+    padding-top: 10px;
+}
+
+.sin h1{
+    padding-top: 20px;
+}
+
+.hilo button{
+    background-color:#2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+}
