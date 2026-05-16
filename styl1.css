@@ -200,3 +200,107 @@
     display: flex;
     gap: 50px;
 }
+
+
+@media (max-width:768px){
+
+    .header{
+        display: flex;
+        padding: 15px 0;
+    }
+
+    .header ul{
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    .told{
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        width: 100%;
+    }
+
+    .tex{
+        width: 90%;
+    }
+
+    .old img{
+        width: 90%;
+        height: auto;
+    }
+
+    .lol{
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .hooltex h1{
+        padding-left: 0;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .hooltex p{
+        padding-left: 0;
+        text-align: center;
+    }
+
+    .Bow1{
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .saas{
+        width: 90%;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .hon{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        padding-top: 30px;
+    }
+
+    .qiil p br,
+    .han p br,
+    .tex p br{
+        display: none;
+    }
+
+    .xiis{
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .grow img{
+        width: 90%;
+    }
+
+    .grow{
+        text-align: center;
+    }
+
+    .yuuz{
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding-bottom: 30px;
+    }
+
+    .gon{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kee h3{
+        padding-left: 0;
+    }
+
+}

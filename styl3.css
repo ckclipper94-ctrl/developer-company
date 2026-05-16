@@ -154,5 +154,106 @@ padding-left: 35px;
     gap: 50px;
 }
 
+
+@media (max-width:768px){
+
+    .header{
+        display: flex;
+        padding: 15px 0;
+    }
+
+    .header ul{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .folo{
+        text-align: center;
+        padding-top: 120px;
+    }
+
+    .folo h1,
+    .folo p{
+        padding-left: 0;
+    }
+
+    .folo p br{
+        display: none;
+    }
+
+    .nan{
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-left: 0;
+    }
+
+    .dow{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .kull{
+        text-align: center;
+    }
+
+    .kull img{
+        width: 90%;
+        margin-left: 0;
+    }
+
+    .kull h5,
+    .kull p{
+        padding-left: 0;
+    }
+
+    .nune{
+        width: 90%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+        padding-bottom: 30px;
+        text-align: center;
+    }
+
+    .nuun h2{
+        padding-left: 0;
+        padding-top: 30px;
+    }
+
+    .nuun p{
+        padding-left: 0;
+    }
+
+    .nuun p br{
+        display: none;
+    }
+
+    .bowe{
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .kee{
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+        padding-bottom: 30px;
+    }
+
+    .gon{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .kee h3{
+        padding-left: 0;
+    }
+
+}
+
     
     

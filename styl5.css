@@ -41,9 +41,6 @@
     border-radius: 2px;
 }
 
-.list li a:hover{
-    background-color: red;
-}
 
 .name button{
      color: #2563eb;
@@ -102,4 +99,60 @@
 
 .sin h1{
     padding-top: 20px;
+}
+
+@media (max-width:768px){
+
+    .header{
+        display: flex;
+        padding: 15px 0;
+    }
+
+    .header ul{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .sing{
+        width: 90%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 180px;
+        padding-left: 0;
+        padding-bottom: 30px;
+        text-align: center;
+    }
+
+    .sin h1{
+        padding-top: 30px;
+    }
+
+    .color{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .name button{
+        width: 250px;
+        padding: 10px;
+    }
+
+    .hilo button{
+        width: 250px;
+        padding: 10px;
+    }
+
+    .dis{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .fiilo button{
+        width: 250px;
+    }
+
 }
